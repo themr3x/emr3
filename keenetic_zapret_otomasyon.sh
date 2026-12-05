@@ -6,7 +6,7 @@
 CONF_FILE="/opt/zapret/config"
 FAKE_DIR="/opt/zapret/files/fake"
 FAKE_BIN="$FAKE_DIR/speed.bin"
-BIN_URL="https://github.com/themr3x/emr3/blob/main/speed.bin"
+BIN_URL="https://raw.githubusercontent.com/themr3x/emr3/main/speed.bin"
 
 download_fake_bin() {
     mkdir -p "$FAKE_DIR"
